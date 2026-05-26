@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Планета Земля</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    body.light {
+      background: #f9f9f9;
+      color: #222;
+    }
+
+    body.dark {
+      background: #222;
+      color: #f9f9f9;
+    }
+
+    .content {
+      max-width: 1200px;
+      margin: auto;
+      padding: 20px;
+      background: inherit;
+    }
+
+    h1, h2 {
+      text-align: center;
+    }
+
+    .infobox {
+      background: #eef;
+      padding: 15px;
+      margin-bottom: 20px;
+      border-radius: 8px;
+    }
+    body.dark .infobox {
+      background: #333;
+      color: #ddd;
+    }
+
+    .section {
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: 20px;
+    }
+
+    .text {
+      flex: 2;
+      padding-right: 20px;
+    }
+
+    .image {
+      flex: 1;
+      text-align: right;
+    }
+
+    .image img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+    }
+
+    iframe {
+      display: block;
+      margin: 30px auto;
+      border: none;
+      border-radius: 8px;
+    }
+
+    .myButton {
+      display: inline-block;
+      margin: 20px auto;
+      padding: 10px 20px;
+      background: #4CAF50;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 5px;
+      text-align: center;
+    }
+
+    .myButton:hover {
+      background: #45a049;
+    }
+
+    .theme-toggle {
+      display: inline-block;
+      margin: 10px;
+      padding: 8px 16px;
+      background: #4CAF50;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body class="light">
+  <div class="content">
+    <button class="theme-toggle" onclick="toggleTheme()">Змінити тему</button>
+    <h1>Земля</h1>
+
+    <div class="infobox">
+      <h2>Основні дані</h2>
+      <p><strong>Радіус:</strong> ~6371 км</p>
+      <p><strong>Площа поверхні:</strong> ~510 млн км²</p>
+      <p><strong>Вода:</strong> ~71%</p>
+      <p><strong>Супутник:</strong> Місяць</p>
+    </div>
+
+    <div class="section">
+      <div class="text" id="text">
+        <p><a href="https://ru.wikipedia.org/wiki/%D0%97%D0%B5%D0%BC%D0%BB%D1%8F" target="_blank">Земля</a> — третя планета від Сонця та єдина відома на сьогодні небесна сфера, де існує життя. Вона належить до планет земної групи й має тверду поверхню, океани та атмосферу, що створюють унікальні умови для розвитку біосфери. Форма Землі близька до кулі, але через обертання навколо своєї осі вона дещо сплюснута біля полюсів. Радіус планети становить приблизно 6371 км, а площа поверхні — понад 510 мільйонів квадратних кілометрів, з яких близько 71% займає вода.</p>
+
+        <p>Земля складається з кількох оболонок: літосфери, гідросфери, атмосфери та біосфери. Взаємодія цих оболонок забезпечує існування різноманітних екосистем. Атмосфера складається переважно з азоту та кисню, а також містить вуглекислий газ, водяну пару й інші гази, що впливають на кліматичні процеси.</p>
+
+        <p>Земля здійснює два основні рухи: обертання навколо своєї осі, що зумовлює зміну дня і ночі, та обертання навколо Сонця, яке визначає пори року. Середня відстань від Сонця становить близько 150 мільйонів кілометрів, що забезпечує оптимальний температурний режим для існування води в рідкому стані. Магнітне поле Землі захищає її від сонячного вітру та космічної радіації.</p>
+
+        <p>На планеті існує величезне різноманіття форм життя — від найпростіших мікроорганізмів до складних багатоклітинних організмів, включно з людиною. Людство стало головною силою, що змінює вигляд планети: розвиває міста, промисловість, сільське господарство, але водночас створює екологічні проблеми — забруднення, вирубку лісів, зміну клімату. Природні ресурси Землі — ґрунти, вода, корисні копалини — є основою існування цивілізації, проте їхнє надмірне використання може призвести до глобальних криз.</p>
+
+        <p>Земля має один природний супутник — <a href="https://uk.wikipedia.org/wiki/%D0%9C%D1%96%D1%81%D1%8F%D1%86%D1%8C_(%D1%81%D1%83%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA)" target="_blank">Місяць</a>, який впливає на припливи й відпливи океанів, стабілізує нахил осі планети та відіграє важливу роль у розвитку життя. Дослідження Землі здійснюються різними науками: геологією, географією, біологією, екологією, а також космічними технологіями, що дозволяють спостерігати планету з орбіти.</p>
+
+        <p>Таким чином, Земля — це не лише небесне тіло, а й складна жива система, де взаємодіють природні процеси й діяльність людини. Вона є унікальним середовищем, яке потребує дбайливого ставлення та охорони, адже від цього залежить майбутнє всього живого.</p>
+      </div>
+
+      <a href="https://www.google.com/maps" target="_blank" class="myButton">Гугл мапа</a>
+
+      <div class="image">
+        <figure>
+          <img src="https://th.bing.com/th/id/OIP.HjSnmxQDQ7JSacfHGpkF7wHaEK?w=318&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="old map">
+        </figure>
+      </div>
+    </div>
+
+    <iframe width="951" height="535" src="https://www.youtube.com/embed/D7Xs7bnGllM" title="Документальний фільм HD Земля створити планету National Geographic Channel" allowfullscreen></iframe>
+
+    <a href="#text" class="myButton">Вгору</a>
+  </div>
+
+  <script>
+    function toggleTheme() {
+      document.body.classList.toggle('dark');
+      document.body.classList.toggle('light');
+      if (document.body.classList.contains('dark')) {
+        localStorage.setItem('theme', 'dark');
+      } else {
+        localStorage.setItem('theme', 'light');
+      }
+    }
+    window.onload = function() {
+      const savedTheme = localStorage.getItem('theme');
+      if (savedTheme) {
+        document.body.className = savedTheme;
+      }
+    }
+  </script>
+  <div class="share-buttons">
+  <h3>Поділитися сторінкою:</h3>
+  <a href="https://www.facebook.com/sharer/sharer.php?u=https://example.com" 
+     target="_blank" class="myButton">Facebook</a>
+
+  <a href="https://twitter.com/intent/tweet?url=https://example.com&text=Цікава%20сторінка%20про%20Землю!" 
+     target="_blank" class="myButton">Twitter</a>
+
+  <a href="https://t.me/share/url?url=https://example.com&text=Цікава%20сторінка%20про%20Землю!" 
+     target="_blank" class="myButton">Telegram</a>
+</div>
+
+<style>
+  .share-buttons {
+    text-align: center;
+    margin-top: 20px;
+  }
+  .share-buttons .myButton {
+    margin: 5px;
+  }
+</style>
+<head>
+  <meta charset="UTF-8">
+  <title>Планета Земля</title>
+  <!-- Додаємо viewport -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    .content {
+      max-width: 1200px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    .section {
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: 20px;
+    }
+
+    .text { flex: 2; padding-right: 20px; }
+    .image { flex: 1; text-align: right; }
+    .image img { max-width: 100%; height: auto; border-radius: 8px; }
+
+    /* Адаптивність для мобільних */
+    @media (max-width: 768px) {
+      .section {
+        flex-direction: column; /* текст і картинка стають вертикально */
+      }
+      .text {
+        padding-right: 0;
+      }
+      .image {
+        text-align: center;
+        margin-top: 15px;
+      }
+      iframe {
+        width: 100%; /* відео займає всю ширину */
+        height: auto;
+      }
+      .myButton, .theme-toggle {
+        width: 100%; /* кнопки на всю ширину */
+        box-sizing: border-box;
+      }
+    }
+  </style>
+</head>
+<!-- Кнопка перекладу -->
+<button onclick="translatePage()">Translate</button>
+
+<div id="earthText">
+  <p>Земля — третя планета від Сонця та єдина відома на сьогодні небесна сфера, де існує життя.</p>
+</div>
+
+<script>
+  let translated = false;
+
+  function translatePage() {
+    const textBlock = document.getElementById("earthText");
+
+    if (!translated) {
+      textBlock.innerHTML = `
+        <p>Earth is the third planet from the Sun and the only known celestial body where life exists.</p>
+      `;
+      translated = true;
+    } else {
+      textBlock.innerHTML = `
+        <p>Земля — третя планета від Сонця та єдина відома на сьогодні небесна сфера, де існує життя.</p>
+      `;
+      translated = false;
+    }
+  }
+</script>
+
+<div class="quiz-box">
+  <h3>Міні‑вікторина: Що ти знаєш про Землю?</h3>
+
+  <div id="quiz">
+    <p>1. Яка частка поверхні Землі вкрита водою?</p>
+    <button onclick="checkAnswer(1,'A')">A) 50%</button>
+    <button onclick="checkAnswer(1,'B')">B) 71%</button>
+    <button onclick="checkAnswer(1,'C')">C) 90%</button>
+
+    <p>2. Скільки часу Земля обертається навколо Сонця?</p>
+    <button onclick="checkAnswer(2,'A')">A) 365 днів</button>
+    <button onclick="checkAnswer(2,'B')">B) 180 днів</button>
+    <button onclick="checkAnswer(2,'C')">C) 400 днів</button>
+
+    <p>3. Який природний супутник має Земля?</p>
+    <button onclick="checkAnswer(3,'A')">A) Марс</button>
+    <button onclick="checkAnswer(3,'B')">B) Місяць</button>
+    <button onclick="checkAnswer(3,'C')">C) Венера</button>
+
+    <p>4. Яка найбільша пустеля світу?</p>
+    <button onclick="checkAnswer(4,'A')">A) Сахара</button>
+    <button onclick="checkAnswer(4,'B')">B) Антарктида</button>
+    <button onclick="checkAnswer(4,'C')">C) Гобі</button>
+
+    <p>5. Найвища гора на Землі?</p>
+    <button onclick="checkAnswer(5,'A')">A) Кіліманджаро</button>
+    <button onclick="checkAnswer(5,'B')">B) Еверест</button>
+    <button onclick="checkAnswer(5,'C')">C) Монблан</button>
+
+    <p>6. Який океан найбільший?</p>
+    <button onclick="checkAnswer(6,'A')">A) Атлантичний</button>
+    <button onclick="checkAnswer(6,'B')">B) Тихий</button>
+    <button onclick="checkAnswer(6,'C')">C) Індійський</button>
+
+    <p>7. Скільки континентів на Землі?</p>
+    <button onclick="checkAnswer(7,'A')">A) 5</button>
+    <button onclick="checkAnswer(7,'B')">B) 6</button>
+    <button onclick="checkAnswer(7,'C')">C) 7</button>
+
+    <p>8. Яка країна має найбільше населення?</p>
+    <button onclick="checkAnswer(8,'A')">A) Китай</button>
+    <button onclick="checkAnswer(8,'B')">B) Індія</button>
+    <button onclick="checkAnswer(8,'C')">C) США</button>
+
+    <p>9. Який материк найменший?</p>
+    <button onclick="checkAnswer(9,'A')">A) Австралія</button>
+    <button onclick="checkAnswer(9,'B')">B) Європа</button>
+    <button onclick="checkAnswer(9,'C')">C) Антарктида</button>
+
+    <p>10. Яка річка найдовша?</p>
+    <button onclick="checkAnswer(10,'A')">A) Амазонка</button>
+    <button onclick="checkAnswer(10,'B')">B) Ніл</button>
+    <button onclick="checkAnswer(10,'C')">C) Янцзи</button>
+
+    <p>11. Який океан найменший?</p>
+    <button onclick="checkAnswer(11,'A')">A) Північний Льодовитий</button>
+    <button onclick="checkAnswer(11,'B')">B) Індійський</button>
+    <button onclick="checkAnswer(11,'C')">C) Атлантичний</button>
+
+    <p>12. Яка країна найбільша за площею?</p>
+    <button onclick="checkAnswer(12,'A')">A) США</button>
+    <button onclick="checkAnswer(12,'B')">B) Росія</button>
+    <button onclick="checkAnswer(12,'C')">C) Канада</button>
+  </div>
+
+  <p id="result"></p>
+</div>
+
+<script>
+  const answers = {
+    1: 'B',
+    2: 'A',
+    3: 'B',
+    4: 'B',
+    5: 'B',
+    6: 'B',
+    7: 'C',
+    8: 'B',
+    9: 'A',
+    10: 'B',
+    11: 'A',
+    12: 'B'
+  };
+  let score = 0;
+  let answered = 0;
+
+  function checkAnswer(question, choice) {
+    if (answers[question] === choice) {
+      score++;
+    }
+    answered++;
+    if (answered === Object.keys(answers).length) {
+      document.getElementById('result').textContent =
+        "Твій результат: " + score + " з " + Object.keys(answers).length;
+    }
+  }
+</script>
+
+
+<style>
+  .quiz-box {
+    margin-top: 30px;
+    padding: 15px;
+    border: 2px solid #4CAF50;
+    border-radius: 8px;
+    background: #eef;
+  }
+  .quiz-box button {
+    margin: 5px;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    background: #4CAF50;
+    color: #fff;
+    cursor: pointer;
+  }
+  .quiz-box button:hover {
+    background: #45a049;
+  }
+</style>
+
+<script>
+  const answers = {
+    1: 'B',
+    2: 'A',
+    3: 'B'
+  };
+  let score = 0;
+  let answered = 0;
+
+  function checkAnswer(question, choice) {
+    if (answers[question] === choice) {
+      score++;
+    }
+    answered++;
+    if (answered === Object.keys(answers).length) {
+      document.getElementById('result').textContent = 
+        "Твій результат: " + score + " з " + Object.keys(answers).length;
+    }
+  }
+</script>
+<div class="game-box">
+  <h3>Міні‑гра: Знайди континент</h3>
+  <p id="question">На якому континенті знаходиться річка Амазонка?</p>
+
+  <button onclick="checkContinent('Африка')">Африка</button>
+  <button onclick="checkContinent('Південна Америка')">Південна Америка</button>
+  <button onclick="checkContinent('Європа')">Європа</button>
+  <button onclick="checkContinent('Азія')">Азія</button>
+
+  <p id="result"></p>
+</div>
+
+<style>
+  .game-box {
+    margin-top: 30px;
+    padding: 15px;
+    border: 2px solid #4CAF50;
+    border-radius: 8px;
+    background: #eef;
+    text-align: center;
+  }
+  .game-box button {
+    margin: 5px;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    background: #4CAF50;
+    color: #fff;
+    cursor: pointer;
+  }
+  .game-box button:hover {
+    background: #45a049;
+  }
+</style>
+
+<script>
+  const correctAnswer = "Південна Америка";
+
+  function checkContinent(choice) {
+    const result = document.getElementById("result");
+    if (choice === correctAnswer) {
+      result.textContent = "✅ Правильно! Амазонка протікає у Південній Америці.";
+    } else {
+      result.textContent = "❌ Неправильно. Спробуй ще!";
+    }
+  }
+</script>
+
+</body>
+</html>
